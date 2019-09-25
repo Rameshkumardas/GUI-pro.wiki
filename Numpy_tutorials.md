@@ -1,0 +1,6 @@
+Numpy is a general-purpose array-processing package. It provides a high-performance multidimensional array object, and tools for working with these arrays. It is the fundamental package for scientific computing with Python. ... A powerful N-dimensional array object.
+NumPy is the most basic yet a powerful package for scientific computing and data manipulation in Python. It is an open source library available in Python. It helps as to do the mathematical and scientific operation and used extensively in data science. It allows us to work with multi-dimensional arrays and matrices.
+
+NumPy (pronounced /ˈnʌmpaɪ/ (NUM-py) or sometimes /ˈnʌmpi/ (NUM-pee)) is a library for the Python programming language, adding support for large, multi-dimensional arrays and matrices, along with a large collection of high-level mathematical functions to operate on these arrays
+
+Numpy (Links to an external site.) is the core library for scientific computing in Python. It provides a high-performance multidimensional array object, and tools for working with these arrays. ... Size - Numpy data structures take up less space. Performance - they have a need for speed and are faster than lists.
